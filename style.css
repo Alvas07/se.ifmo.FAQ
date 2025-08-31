@@ -1,0 +1,226 @@
+@font-face {
+    font-family: 'MyCustomFont';
+    src: url('resources/centurygothic.ttf') format('ttf');
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Century Gothic', 'MyCustomFont', "Product Sans";
+}
+
+body {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    color: #1e1e1e;
+    line-height: 1.6;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #333;
+    font-family: 'Century Gothic', 'MyCustomFont', "Product Sans", sans-serif;
+}
+
+main {
+    flex: 1;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.intro {
+    margin-bottom: 48px;
+}
+
+.intro p, .intro ul li, .intro p b, .intro p i, .intro p b *, .intro p i *, .intro p u, .intro p u *, li, li * {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    margin-bottom: 1.2em;
+    text-align: justify;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.red-span {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    margin-bottom: 1.2em;
+    text-align: justify;
+    color:red;
+    font-size: 1.2rem;
+}
+
+.green-span {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    margin-bottom: 1.2em;
+    text-align: justify;
+    color:green;
+    font-size: 1.2rem;
+}
+
+.orange-span {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    margin-bottom: 1.2em;
+    text-align: justify;
+    color:rgb(224, 157, 31);
+    font-size: 1.2rem;
+}
+
+summary {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 16px;
+    color: #2d9b54
+}
+
+details {
+    margin-bottom: 24px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+details[open] {
+    background-color: #f0f8ff;
+    border-color: #3b82f6;
+}
+
+ul, ul li, ul li b, ul li b * {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    list-style: none;
+    padding-left: 0;
+}
+
+.links {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.column {
+    flex: 1;
+    min-width: 260px;
+}
+
+.column a,
+.column a:visited,
+.column a:active,
+.column a:focus, 
+ul li a,
+ul li a:visited,
+ul li a:active,
+ul li a:focus {
+    color: #1e1e1e;
+}
+
+details a, p a {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    text-decoration: underline;
+    font-weight: bold;
+    color: #1e1e1e;
+}
+
+.column a {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    display: block;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: #1e1e1e;
+    background-color: #eaeef2;
+    padding: 14px 20px;
+    border-left: 5px solid #cbd5e1;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.column a:hover {
+    background-color: #dce3ea;
+    border-left-color: #3b82f6;
+    color: #0f172a;
+}
+
+footer {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    text-align: center;
+    padding: 24px 0;
+    color: #666;
+    font-size: 0.9rem;
+    border-top: 1px solid #ddd;
+    margin-top: 60px;
+}
+
+.logo {
+    width: 1000px;
+    margin-left: 50px;
+}
+.duck-footer {
+    width: 50px;
+    margin-bottom: 12px;
+}
+
+.back-wrapper {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.back-button {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    display: inline-block;
+    font-size: 1rem;
+    color: #1e1e1e;
+    background-color: #b2f5ca;
+    text-decoration: none;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: #b2f5ca;
+}
+
+.green-bg {
+    background-color: #b2f5ca;
+    color: #1e1e1e;
+    padding: 4px 8px;
+}
+
+.orange-bg {
+    background-color: #fed7aa;
+    color: #1e1e1e;
+    padding: 4px 8px;
+    display: inline-block;
+}
+
+.red-bg {
+    background-color: #e68080;
+    color: #1e1e1e;
+    padding: 4px 8px;
+    font-weight: bold;
+}
+
+.building-image {
+    width: 320px;     
+    height: 180px;      
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+ol li::marker {
+    font-family: 'Century Gothic', 'MyCustomFont', 'Product Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: bold;;
+}
